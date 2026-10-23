@@ -12,7 +12,7 @@
 
 The Alchemical-3D ecosystem consists of several active projects designed to tackle distinct challenges in modern 3D printing:
 
-### 🧪 [Alembic (Toolhead)](https://github.com/Alchemical-3D/Alembic)
+### 🧪 [Alembic (Toolhead)](https://github.com/Alchemical-3D/Alembic_Toolhead)
 A highly specialized, lightweight toolhead replacing bulky fans with a rigid, compressed air cooling architecture. Designed to integrate seamlessly with Pneuma for high-performance part cooling and unobstructed nozzle visibility.  Alembic has proven to manage bridging and overhangs in a superior manner while also reducing toolhead weight and footprint.  This system penetrates the thermal boundary layer easily for optimal cooling.
 * **Key Features:** High Speed Air Part Cooling, Lightweight Frame, Dedicated Umbilical Routing.
 
