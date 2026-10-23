@@ -28,7 +28,7 @@ An active, solid-state filament dehumidification system. Retort provides consist
 An active, solid-state/dessicant based filament system. Retort provides consistent, controlled environments for hygroscopic filaments, driven by a custom control board.  The primary function of this project is drying engineering grade filaments, but its use cases extend to almost all common filaments.
 * **Key Features:** Hight Temp Filament Dryer, Closed Loop Environmental Control.
 
-### 🥣 [Pestle (Rotational Bowden)](https://github.com/Alchemical-3D/Pestle)
+### 🥣 [Pestle (Rotational Bowden)](https://github.com/Alchemical-3D/Pestle_Rotational_Bowden)
 A flexible, ultra-lightweight extruder designed to ride the X-gantry (or elsewhere) with full rotational movement. Pestle allows for the shortest possible Bowden tube routing by removing bend radii from the extrusion path as it angles toward toolhead locations, decreasing Pressure Advance values while keeping the toolhead exceptionally light.  This system was designed particularly for use with Cartesian printers.
 * **Key Features:** Free Rotating Assembly, BMG Internals, Nema 14 Support, High Quality Printing.
 
