@@ -21,16 +21,20 @@ A remote pneumatic driven toolhead cooling system. By replacing cooling fans in 
 * **Key Features:** Remote Blower Integration, Optimized Airflow Routing, High Overhang and Bridge performance, High Speed Printing.
 
 ### 💧 [Retort-A (Dehumidifier)](https://github.com/Alchemical-3D/Retort)
-An active, solid-state filament dehumidification system. Retort provides consistent, controlled environments for hygroscopic filaments, driven by a custom control board.  The primary function of this project is filament storage, but its use cases are infinite where granualar moisture control is desired.
+An active, solid-state filament dehumidification system. Retort provides consistent, controlled environments for hygroscopic filaments, driven by a custom control board.  The primary function of this project is filament storage, but its use cases are infinite where granular moisture control is desired.
 * **Key Features:** Closed Loop Environmental Control.
 
 ### 💧 [Retort-B (Filament Dryer)](https://github.com/Alchemical-3D/Retort)
-An active, solid-state/dessicant based filament system. Retort provides consistent, controlled environments for hygroscopic filaments, driven by a custom control board.  The primary function of this project is drying engineering grade filaments, but its use cases extend to almost all common filaments.
-* **Key Features:** Hight Temp Filament Dryer, Closed Loop Environmental Control.
+An active, solid-state/desiccant based filament system. Retort provides consistent, controlled environments for hygroscopic filaments, driven by a custom control board.  The primary function of this project is drying engineering grade filaments, but its use cases extend to almost all common filaments.
+* **Key Features:** High Temp Filament Dryer, Closed Loop Environmental Control.
 
 ### 🥣 [Pestle (Rotational Bowden)](https://github.com/Alchemical-3D/Pestle_Rotational_Bowden)
 A flexible, ultra-lightweight extruder designed to ride the X-gantry (or elsewhere) with full rotational movement. Pestle allows for the shortest possible Bowden tube routing by removing bend radii from the extrusion path as it angles toward toolhead locations, decreasing Pressure Advance values while keeping the toolhead exceptionally light.  This system was designed particularly for use with Cartesian printers.
-* **Key Features:** Free Rotating Assembly, BMG Internals, Nema 14 Support, High Quality Printing.
+* **Key Features:** Free Rotating Assembly, BMG Internals, NEMA 14 Support, High Quality Printing.
+
+### 🛠️ [Maker-Tools (Tools & Filament Reference)](https://github.com/Alchemical-3D/Maker-Tools)
+A curated reference catalog of recommended maker tools, workshop hardware, and filament property breakdowns used to design, prototype, and build the Alchemical-3D ecosystem.
+* **Key Features:** Polymer Thermal & Mechanical Reference Guides, Curated Shop Tooling & Consumables.
 
 ---
 
@@ -53,3 +57,7 @@ Contributions, bug reports, and feature requests are always welcome across all o
 <div align="center">
   <i>"Transmuting ideas into reality, layer by layer."</i>
 </div>
+
+***
+*Documentation prepared with AI editorial assistance • Engineered & maintained by Alchemical-3D.*
+
