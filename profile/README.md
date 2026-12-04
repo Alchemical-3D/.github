@@ -5,12 +5,26 @@
 
   <img src="https://raw.githubusercontent.com/Alchemical-3D/Brand/main/assets/svg/Alchemical-3D-Badge-Gradient-PRIMARY-Alchemical-3D-Logo-Gradient-PRIMARY-Transparent-Background.svg" alt="Alchemical-3D Banner" width="60%" />
   
-  <p>We are an open-source hardware and software development organization dedicated to pushing the boundaries of consumer 3D printing. Our focus is on engineering advanced, accessible upgrades that improve print quality, reliability, and functionality.</p>
+  <p>We are an open-source hardware and software development organization pushing the boundaries of consumer 3D printing and practical local AI engineering tools. Our focus is building accessible, reliable upgrades—from high-performance printer subsystems to local-first AI workflows you actually own.</p>
 </div>
 
 ---
 
-The Alchemical-3D ecosystem consists of several active projects designed to tackle distinct challenges in modern 3D printing:
+The Alchemical-3D ecosystem spans two active areas—our newest **AI Engineering & Local Tooling** projects alongside our **3D Printing Hardware & Maker** projects:
+
+## 🤖 AI Engineering & Local Tooling
+
+### ⚙️ [Apprentice (Local AI Sidecar)](https://github.com/Alchemical-3D/Apprentice)
+A modular, pure-Python local helper that sits beside your cloud AI assistant to cut quota burn and handle repetitive file reading, diff reviews, test runs, and starter drafts locally. Starts immediately in pure-CPU `0-GPU` mode on any laptop or workstation, and scales automatically across local GPUs (`llama.cpp`, LM Studio, or Ollama) while verifying every quote verbatim on disk.
+* **Key Features:** Instant `0-GPU` Savings, Optional Local GPU Scaling, Strict Loopback Privacy, Disk-Verified Grounding, Pure Python Stdlib (`Apache 2.0`).
+
+### 🧬 [Homunculus (AI Memory, Verification & Data Safety)](https://github.com/Alchemical-3D/Homunculus)
+A portable AI co-engineering framework that separates read-only core tooling (`CoreGuard`) from `100%` writable Markdown & Obsidian project memory. Prevents cold-start amnesia across long-running projects via `kickstart` / `preflight` / `handoff`, checks quantitative claims and citations (`homunculus_verify`), blocks secret and cross-client leaks (`homunculus_audit`), and tests risky scripts inside Copy-on-Write sandboxes.
+* **Key Features:** Writable Markdown / Obsidian Graph, Fast SQLite FTS5 + Optional CPU Embeddings, Deterministic Claim Receipts, Multi-Compartment Data Firewall, Modular Skill Packs (`Apache 2.0`).
+
+---
+
+## 🛠️ 3D Printing Hardware & Maker Ecosystem
 
 ### 🧪 [Alembic (Toolhead)](https://github.com/Alchemical-3D/Alembic_Toolhead)
 A highly specialized, lightweight toolhead replacing bulky fans with a rigid, compressed air cooling architecture. Designed to integrate seamlessly with Pneuma for high-performance part cooling and unobstructed nozzle visibility.  Alembic has proven to manage bridging and overhangs in a superior manner while also reducing toolhead weight and footprint.  This system penetrates the thermal boundary layer easily for optimal cooling.
@@ -48,7 +62,7 @@ Alchemical-3D is driven by passion and the open-source community. If you use our
 ---
 
 ## 📜 License & Contribution
-We believe in open-source collaboration. Most of our hardware designs are released under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license, ensuring the community can learn, modify, and build upon our work.
+We believe in open-source collaboration. Most of our hardware designs are released under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license, while our AI engineering software tools (**Apprentice** and **Homunculus**) are released under the **Apache License 2.0**, ensuring the community can learn, modify, and build upon our work.
 
 Contributions, bug reports, and feature requests are always welcome across all our repositories!
 
