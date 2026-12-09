@@ -6,6 +6,13 @@
   <img src="https://raw.githubusercontent.com/Alchemical-3D/Brand/main/assets/svg/Alchemical-3D-Badge-Gradient-PRIMARY-Alchemical-3D-Logo-Gradient-PRIMARY-Transparent-Background.svg" alt="Alchemical-3D Banner" width="60%" />
   
   <p>We are an open-source hardware and software development organization pushing the boundaries of consumer 3D printing and practical local AI engineering tools. Our focus is building accessible, reliable upgrades—from high-performance printer subsystems to local-first AI workflows you actually own.</p>
+
+  <p>
+    <a href="https://alchemical3d.net"><b>Website (alchemical3d.net)</b></a> &nbsp;•&nbsp;
+    <a href="https://discord.gg/aE49DW2xXe"><b>Discord</b></a> &nbsp;•&nbsp;
+    <a href="https://ko-fi.com/alchemical3d"><b>Ko-fi</b></a> &nbsp;•&nbsp;
+    <a href="mailto:we@alchemical3d.net"><b>we@alchemical3d.net</b></a>
+  </p>
 </div>
 
 ---
