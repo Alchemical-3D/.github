@@ -10,6 +10,8 @@
   <p>
     <a href="https://alchemical3d.net"><b>Website (alchemical3d.net)</b></a> &nbsp;•&nbsp;
     <a href="https://discord.gg/aE49DW2xXe"><b>Discord</b></a> &nbsp;•&nbsp;
+    <a href="https://x.com/Alchemical3D"><b>X (@Alchemical3D)</b></a> &nbsp;•&nbsp;
+    <a href="https://www.reddit.com/r/Alchemical3D/"><b>Reddit (r/Alchemical3D)</b></a> &nbsp;•&nbsp;
     <a href="https://ko-fi.com/alchemical3d"><b>Ko-fi</b></a> &nbsp;•&nbsp;
     <a href="mailto:we@alchemical3d.net"><b>we@alchemical3d.net</b></a>
   </p>
